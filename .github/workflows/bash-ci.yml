@@ -1,5 +1,13 @@
 
 
+name: Bash Script CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.sh'
+
 jobs:
   ci-bash:
     runs-on: ubuntu-latest
